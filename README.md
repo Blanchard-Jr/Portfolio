@@ -13,7 +13,7 @@
 
 Administrateur Réseaux & Sécurité certifié **Cisco CCNA 200-301**, avec une expérience dans l'exploitation et le maintien en condition opérationnelle d'infrastructures multi-sites.
 
-En cours de préparation à la certification **Fortinet FCP Network Security**, avec pour objectif d'évoluer vers un poste d'Ingénieur Réseaux & Sécurité.
+La certification **Fortinet NSE 4 (FortiOS 7.6 Administrator)** est réussie, avec pour objectif d'évoluer vers un poste d'Ingénieur Réseaux & Sécurité.
 
 ---
 

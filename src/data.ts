@@ -83,10 +83,11 @@ export const certifications = [
       "Commutation, VLAN, EtherChannel, routage IPv4/IPv6, NAT, ACL, dépannage.",
   },
   {
-    name: "Fortinet FCP Network Security",
-    status: "En préparation",
+ name: "Fortinet NSE 4, FortiOS 7.6 Administrator",
+    status: "Examen réussi, décembre 2026",
+    verifyUrl: "https://www.credly.com/badges/8d56d93d-4df8-4f49-a4ce-66e4701d4d03/public_url",
     detail:
-      "Administration FortiGate, politiques, NAT, VPN IPsec/SSL, SD-WAN.",
+      "Déploiement et configuration de FortiGate, politiques pare-feu et authentification, inspection de contenu, routage, VPN.",
   },
 ];
 
@@ -192,7 +193,7 @@ export const labs = [
     summary:
       "Architecture SD-WAN avec répartition de charge, supervision SLA et NAT multi-WAN. Bascule automatique quand un lien WAN se dégrade.",
     tools: "FortiGate, SD-WAN, NAT, EVE-NG",
-    status: "Objectif FCP",
+    status: "Fortinet",
   },
   {
     title: "Architecture LAN 3-Tier",

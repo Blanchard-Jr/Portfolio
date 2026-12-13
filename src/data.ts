@@ -3,8 +3,8 @@ import photo from "./assets/blanchard-koubemba.jpg";
 
 export const profile = {
   name: "Blanchard KOUBEMBA",
-  role: "Administrateur Systèmes & Réseaux",
-  email: "blanchardkoubemba@gmail.com",
+  role: "Administrateur Systèmes, Réseaux et Sécurité",
+  email: "blanchard_koubemba@yahoo.fr",
   phone: "+33 7 55 17 71 66",
   phoneHref: "tel:+33755177166",
   location: "Lyon, Auvergne-Rhône-Alpes",

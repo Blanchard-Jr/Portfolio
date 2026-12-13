@@ -14,8 +14,7 @@ export default function Contact() {
       <div className="mx-auto max-w-5xl px-5 py-20">
         <h2 className="text-2xl font-semibold">Contact</h2>
         <p className="mt-3 max-w-xl text-muted">
-          Je cherche un poste d'administrateur ou d'ingénieur réseaux et sécurité à Lyon et
-          alentours. Permis B, véhicule personnel, disponible rapidement.
+          Un projet, une question technique ou un échange autour des réseaux et de la sécurité : n'hésitez pas à me contacter.
         </p>
         <ul className="mt-8 grid gap-4 sm:grid-cols-2">
           {items.map(({ icon: Icon, label, href }) => (

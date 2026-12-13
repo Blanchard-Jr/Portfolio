@@ -1,4 +1,3 @@
-
 import photo from "./assets/blanchard-koubemba.jpg";
 
 export const profile = {
@@ -10,28 +9,15 @@ export const profile = {
   location: "Lyon, Auvergne-Rhône-Alpes",
   linkedin: "https://www.linkedin.com/in/blanchard-koubemba-a9524ab5/",
   github: "https://github.com/Blanchard-Jr",
-  labsRepo: "https://github.com/Blanchard-Jr/labs-reseau-securite",
   cv: "/CV_Blanchard_Koubemba.pdf",
   photo: photo,
 };
 
 export const figures = [
-  {
-    value: "150+",
-    label: "établissements de santé sur la plateforme que j'exploite",
-  },
-  {
-    value: "800",
-    label: "collaborateurs sur le SI que j'ai administré",
-  },
-  {
-    value: "300+",
-    label: "postes déployés sous Windows 10 et Linux",
-  },
-  {
-    value: "5+ ans",
-    label: "en environnements multi-sites",
-  },
+  { value: "150+", label: "établissements de santé sur la plateforme que j'exploite" },
+  { value: "800", label: "collaborateurs sur le SI que j'ai administré" },
+  { value: "300+", label: "postes déployés sous Windows 10 et Linux" },
+  { value: "5+ ans", label: "en environnements multi-sites" },
 ];
 
 export const skills = [
@@ -76,15 +62,14 @@ export const skills = [
 export const certifications = [
   {
     name: "Cisco CCNA 200-301",
-    status: "Obtenue",
+    status: "Certification réussie, février 2026",
     verifyUrl:
       "https://cp.certmetrics.com/cisco/en/public/verify/credential/328896ebc1b041579c057d945b48aff6",
-    detail:
-      "Commutation, VLAN, EtherChannel, routage IPv4/IPv6, NAT, ACL, dépannage.",
+    detail: "Commutation, VLAN, EtherChannel, routage IPv4/IPv6, NAT, ACL, dépannage.",
   },
   {
- name: "Fortinet NSE 4, FortiOS 7.6 Administrator",
-    status: "Examen réussi, décembre 2026",
+    name: "Fortinet NSE 4, FortiOS 7.6 Administrator",
+    status: "Certification réussie, décembre 2026",
     verifyUrl: "https://www.credly.com/badges/8d56d93d-4df8-4f49-a4ce-66e4701d4d03/public_url",
     detail:
       "Déploiement et configuration de FortiGate, politiques pare-feu et authentification, inspection de contenu, routage, VPN.",
@@ -92,21 +77,9 @@ export const certifications = [
 ];
 
 export const formations = [
-  {
-    year: "2024",
-    title: "Administrateur Systèmes, Réseaux et Sécurité (Bac+4)",
-    school: "OpenClassrooms",
-  },
-  {
-    year: "2021",
-    title: "Bachelor Responsable Ingénierie Systèmes & Réseaux",
-    school: "CESI Dijon",
-  },
-  {
-    year: "2020",
-    title: "Mastère I Électronique, Énergie électrique et Automatique",
-    school: "Université de Lorraine, Nancy",
-  },
+  { year: "2024", title: "Administrateur Systèmes, Réseaux et Sécurité (Bac+4)", school: "OpenClassrooms" },
+  { year: "2021", title: "Bachelor Responsable Ingénierie Systèmes & Réseaux", school: "CESI Dijon" },
+  { year: "2020", title: "Mastère I Électronique, Énergie électrique et Automatique", school: "Université de Lorraine, Nancy" },
 ];
 
 export const experiences = [
@@ -146,8 +119,7 @@ export const experiences = [
     company: "Fokus IT (client Fives CorTX)",
     period: "Avril à novembre 2023",
     place: "Lyon",
-    context:
-      "Maintien en condition opérationnelle de l'infrastructure et support N2.",
+    context: "Maintien en condition opérationnelle de l'infrastructure et support N2.",
     points: [
       "Administration Windows Server et Active Directory (DHCP, GPO, WSUS).",
       "Supervision et analyse des événements avec Graylog et Splunk.",
@@ -172,8 +144,7 @@ export const experiences = [
     company: "Yoplait",
     period: "Octobre 2020 à août 2021",
     place: "Auxerre",
-    context:
-      "Gestion du parc informatique, déploiement de postes et incidents N1/N2.",
+    context: "Gestion du parc informatique, déploiement de postes et incidents N1/N2.",
     points: [],
     tools: "",
   },
@@ -183,10 +154,10 @@ export const labs = [
   {
     title: "VPN IPsec site-à-site entre un siège et une agence",
     summary:
-      "Deux sites reliés par un tunnel IPsec via Internet, avec des FortiGate des deux côtés. Le siège segmente ses postes en trois VLAN (10, 20, 30) derrière un cœur de réseau. L’agence héberge un datacenter avec AD, DNS, DHCP, fichiers, GLPI et Zabbix.",
-    tools:
-      "FortiGate, IPsec, VLAN, Cisco IOS, Windows Server, Linux, EVE-NG",
+      "Deux sites reliés par un tunnel IPsec via Internet, avec des FortiGate des deux côtés et une paire de FortiGate en haute disponibilité (HA) à l'agence. Le siège segmente ses postes en trois VLAN (10, 20, 30) derrière un cœur de réseau. L'agence héberge un datacenter avec AD, DNS, DHCP, fichiers, GLPI et Zabbix.",
+    tools: "FortiGate, IPsec, HA, VLAN, Cisco IOS, Windows Server, Linux, EVE-NG",
     status: "Projet phare",
+    url: "https://github.com/Blanchard-Jr/fortigate-hq-branch-ipsec-ha-lab",
   },
   {
     title: "SD-WAN multi-WAN avec FortiGate",
@@ -194,6 +165,7 @@ export const labs = [
       "Architecture SD-WAN avec répartition de charge, supervision SLA et NAT multi-WAN. Bascule automatique quand un lien WAN se dégrade.",
     tools: "FortiGate, SD-WAN, NAT, EVE-NG",
     status: "Fortinet",
+    url: "https://github.com/Blanchard-Jr/labs-reseau-securite/tree/main/lab-fortigate-sdwan-multiwan",
   },
   {
     title: "Architecture LAN 3-Tier",
@@ -201,6 +173,7 @@ export const labs = [
       "Modèle hiérarchique Core, Distribution et Access avec redondance HSRP v2, agrégation EtherChannel et routage inter-VLAN.",
     tools: "VLAN, HSRP v2, EtherChannel, Cisco IOS, Packet Tracer",
     status: "CCNA",
+    url: "https://github.com/Blanchard-Jr/projets-techniques/tree/main/architecture-n-tiers",
   },
   {
     title: "OSPF multi-site, DHCP et ACL",
@@ -208,6 +181,25 @@ export const labs = [
       "Routage OSPF entre deux sites distants, DHCP centralisé et filtrage du trafic par ACL étendues. Validation de bout en bout et dépannage.",
     tools: "OSPF, DHCP, ACL étendues, Cisco IOS, Packet Tracer",
     status: "CCNA",
+    url: "https://github.com/Blanchard-Jr/labs-reseau-securite/tree/main/lab-ccna-ospf-dhcp-acl",
+  },
+];
+
+export const repos = [
+  {
+    name: "labs-reseau-securite",
+    description: "Labs post-CCNA et Fortinet : SD-WAN FortiGate, OSPF, DHCP et ACL.",
+    url: "https://github.com/Blanchard-Jr/labs-reseau-securite",
+  },
+  {
+    name: "fortigate-hq-branch-ipsec-ha-lab",
+    description: "VPN IPsec site-à-site entre un siège et une agence, FortiGate en haute disponibilité.",
+    url: "https://github.com/Blanchard-Jr/fortigate-hq-branch-ipsec-ha-lab",
+  },
+  {
+    name: "projets-techniques",
+    description: "Projets de formation en administration systèmes et réseaux, dont l'architecture 3-tier.",
+    url: "https://github.com/Blanchard-Jr/projets-techniques",
   },
 ];
 

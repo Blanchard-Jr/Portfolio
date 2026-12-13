@@ -1,6 +1,6 @@
-
-import { Download, Mail } from "lucide-react";
+import { Download, Mail, MapPin } from "lucide-react";
 import { figures, profile } from "../data";
+
 
 function Topology() {
   return (
@@ -124,8 +124,11 @@ export default function Home() {
                 Blanchard KOUBEMBA
               </p>
 
-              <p className="mt-1 text-sm text-muted">
-                {profile.role}, {profile.location.split(",")[0]}
+              <p className="mt-1 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-muted">
+                <span>{profile.role}</span>
+                <span className="inline-flex items-center gap-1.5">
+                  <MapPin size={14} aria-hidden="true" /> {profile.location.split(",")[0]}
+                </span>
               </p>
             </div>
           </div>
@@ -135,9 +138,8 @@ export default function Home() {
           </h1>
 
           <p className="mt-6 max-w-lg text-lg text-muted">
-            Certifié Cisco CCNA, je prépare le FCP Network Security
-            pour évoluer vers un poste d'Ingénieur Réseaux & Sécurité.
-            Disponible rapidement.
+            Certifié Cisco CCNA et Fortinet NSE 4 (FortiGate, FortiOS 7.6), j'interviens sur des infrastructures réseau, sécurité et systèmes en environnements multi-sites.
+            Ce portfolio rassemble mes expériences, mes labs et mes projets techniques.
           </p>
 
           {/* Actions */}
